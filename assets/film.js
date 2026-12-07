@@ -14,7 +14,7 @@
   const portrait = () => innerWidth / innerHeight < 0.9;
   let kind = portrait() ? 'm' : 'd';
   const base = () => root.dataset['base' + kind.toUpperCase()];
-  const setHeight = () => { root.style.height = (stages.length * (innerWidth < 860 ? 90 : 105) + 110) + 'vh'; };
+  const setHeight = () => { root.style.height = (Math.round(N / 100 * (innerWidth < 860 ? 95 : 110)) + 110) + 'vh'; };
   setHeight();
 
   let frames = new Array(N), loaded = 0, started = false, gen = 0, need = true;
