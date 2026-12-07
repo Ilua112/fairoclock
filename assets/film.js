@@ -46,25 +46,40 @@
   }
   new IntersectionObserver(e => { if (e[0].isIntersecting && !started) load(); }, { rootMargin: '150% 0px' }).observe(root);
 
-  let W = 0, H = 0;
+  /* Плавность: холст в родном размере кадра (масштабирует GPU через object-fit),
+     рисуем только заранее раскодированные ImageBitmap — без декода и ресайза в кадре анимации.
+     Держим окно раскодированных кадров вокруг текущей позиции, остальные освобождаем. */
+  const WIN = () => (kind === 'm' ? 36 : 24);
+  const bm = new Map(); let pend = 0; const busy = new Set();
   function resize() {
-    const dpr = Math.min(devicePixelRatio || 1, 2);
-    W = cv.width = Math.round(innerWidth * dpr); H = cv.height = Math.round(innerHeight * dpr);
     const k = portrait() ? 'm' : 'd';
-    if (k !== kind) { kind = k; if (poster) poster.src = base() + name(0); if (started) load(); }
+    if (k !== kind) { kind = k; if (poster) poster.src = base() + name(0); bm.forEach(b => b.close && b.close()); bm.clear(); if (started) load(); }
     setHeight(); need = true;
   }
-  const nearest = i => { if (frames[i]) return frames[i]; for (let d = 1; d < 48; d++) { if (frames[i - d]) return frames[i - d]; if (frames[i + d]) return frames[i + d]; } return null; };
+  function size(im) { if (cv.width !== im.naturalWidth || cv.height !== im.naturalHeight) { cv.width = im.naturalWidth; cv.height = im.naturalHeight; need = true; } }
+  function warm(c) {
+    const R = WIN(), g = gen;
+    for (const [i, b] of bm) if (Math.abs(i - c) > R + 8) { b.close && b.close(); bm.delete(i); }
+    if (!self.createImageBitmap) return;
+    for (let d = 0; d <= R && pend < 6; d++) for (const i of d ? [c + d, c - d] : [c]) {
+      if (i < 0 || i >= N || bm.has(i) || busy.has(i) || !frames[i] || pend >= 6) continue;
+      pend++; busy.add(i);
+      createImageBitmap(frames[i]).then(b => { if (g === gen) { bm.set(i, b); if (Math.abs(i - Math.round(cur)) < 2) need = true; } else b.close(); })
+        .catch(() => {}).finally(() => { pend--; busy.delete(i); });
+    }
+  }
+  const pick = i => bm.get(i) || null;
+  const nearest = i => { if (bm.has(i)) return bm.get(i); for (let d = 1; d < 60; d++) { if (bm.has(i - d)) return bm.get(i - d); if (bm.has(i + d)) return bm.get(i + d); } return frames[i] || null; };
   let dA = null, dB = null, dT = -1;
-  const blit = im => { const s = Math.max(W / im.naturalWidth, H / im.naturalHeight); const w = im.naturalWidth * s, h = im.naturalHeight * s; ctx.drawImage(im, (W - w) / 2, (H - h) / 2, w, h); };
   function draw(f) {
-    const a = Math.floor(f), t = Math.round((f - a) * 16) / 16;
+    const a = Math.floor(f), t = Math.round((f - a) * 12) / 12;
     const A = nearest(a); if (!A) return;
-    const B = t > 0 && frames[a + 1] && frames[a + 1] !== A ? frames[a + 1] : null;
+    const nb = pick(a + 1), B = t > 0 && nb && nb !== A ? nb : null;
     if (!need && A === dA && B === dB && t === dT) return;
+    if (A.naturalWidth) size(A); else if (cv.width !== A.width) { cv.width = A.width; cv.height = A.height; }
     dA = A; dB = B; dT = t; need = false;
-    ctx.globalAlpha = 1; blit(A);
-    if (B) { ctx.globalAlpha = t; blit(B); ctx.globalAlpha = 1; }
+    ctx.globalAlpha = 1; ctx.drawImage(A, 0, 0, cv.width, cv.height);
+    if (B) { ctx.globalAlpha = t; ctx.drawImage(B, 0, 0, cv.width, cv.height); ctx.globalAlpha = 1; }
     if (poster && !poster.classList.contains('is-gone')) poster.classList.add('is-gone');
   }
 
@@ -79,8 +94,9 @@
     if (bar) bar.style.transform = `scaleX(${q})`;
   }
   function tick() {
-    cur += (target - cur) * 0.12;
+    cur += (target - cur) * 0.14;
     if (Math.abs(target - cur) < 0.02) cur = target;
+    warm(Math.round(cur + Math.sign(target - cur) * 6));
     draw(cur);
     const fi = Math.round(cur), intro = root.classList.contains('is-intro');
     let at = 0;
