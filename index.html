@@ -2,91 +2,129 @@
 <html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fair O’Clock — Private Watch House, Dubai</title>
 <meta name="description" content="Fair O’Clock sources, verifies and buys back the world's most coveted watches. Private showroom in Dubai, by appointment.">
-<link rel="stylesheet" href="assets/tokens.css?v=4">
-<link rel="stylesheet" href="assets/site.css?v=4">
-<style>
-  .acq{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line2)}
-  .acq div{padding:26px 30px 26px 0;border-bottom:1px solid var(--line)}
-  .acq b{display:block;font-family:var(--serif);font-weight:400;font-size:25px;color:var(--cream)}
-  .acq small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-  @media (max-width:680px){.acq{grid-template-columns:1fr}}
-</style>
+<meta name="theme-color" content="#0d0b09">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="preload" as="image" href="media/film/d/0000.webp">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="medal" viewBox="0 0 200 200"><mask id="mm"><rect width="200" height="200" fill="#fff"/><circle cx="100" cy="100" r="86" fill="none" stroke="#000" stroke-width="2.4"/><text x="100" y="134" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="700" font-size="124" letter-spacing="-3" fill="#000">fo</text></mask><circle cx="100" cy="100" r="97" fill="currentColor" mask="url(#mm)"/></symbol>
+</defs></svg>
 
-<!-- NAV -->
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a href="#top" class="brand"><svg data-mark width="44" height="44"></svg><span class="wm"><small>FAIR</small><b>O&#8217;CLOCK</b></span></a>
-    <nav class="links">
-      <a href="#services"><span class="en">Services</span><span class="ru">Услуги</span></a>
-      <a href="#enquire" data-tab="sell"><span class="en">Sell</span><span class="ru">Продать</span></a>
-      <a href="#club"><span class="en">Private Office</span><span class="ru">Клуб</span></a>
-      <a href="#showroom"><span class="en">Showroom</span><span class="ru">Шоурум</span></a>
-    </nav>
-    <div class="nav-r">
-      <div class="lang"><button data-set="en" class="on">EN</button><button data-set="ru">RU</button></div>
-      <a href="#enquire" class="btn ghost"><span class="en">Enquire</span><span class="ru">Заявка</span></a>
+<header class="nav" id="nav"><div class="wrap">
+  <a href="#top" class="brand" aria-label="Fair O’Clock"><svg class="mk"><use href="#medal"/></svg><span class="wm">Fair O’Clock</span></a>
+  <nav class="links">
+    <a href="#services"><span class="en">Services</span><span class="ru">Услуги</span></a>
+    <a href="#passport"><span class="en">Passport</span><span class="ru">Паспорт</span></a>
+    <a href="#club"><span class="en">Private Office</span><span class="ru">Клуб</span></a>
+    <a href="#showroom"><span class="en">Showroom</span><span class="ru">Шоурум</span></a>
+  </nav>
+  <div class="nav-r">
+    <div class="lang"><button data-set="en" class="on">EN</button><button data-set="ru">RU</button></div>
+    <a href="#enquire" class="btn line"><span class="en">Enquire</span><span class="ru">Заявка</span></a>
+  </div>
+</div></header>
+
+<!-- СКРОЛЛ-ФИЛЬМ -->
+<section class="film is-intro" id="top" data-film data-frames="443" data-base-d="media/film/d/" data-base-m="media/film/m/">
+  <div class="film__stick">
+    <canvas class="film__cv" data-film-cv aria-hidden="true"></canvas>
+    <img class="film__poster" src="media/film/d/0000.webp" alt="" data-film-poster>
+    <div class="film__shade"></div>
+
+    <div class="film__intro">
+      <div class="kick">Private Watch House · Dubai</div>
+      <h1><span class="en">Rare watches.<br><em>Certain provenance.</em></span><span class="ru">Редкие часы.<br><em>Честная история.</em></span></h1>
+      <p><span class="en">We find, verify and buy back the world's most coveted timepieces — privately, by appointment.</span><span class="ru">Находим, проверяем и выкупаем самые желанные часы мира — приватно, по записи.</span></p>
+      <div class="ctas">
+        <a href="#enquire" data-tab="find" class="btn light"><span class="en">Find a watch</span><span class="ru">Найти часы</span><i class="ar"></i></a>
+        <a href="#enquire" data-tab="sell" class="btn line"><span class="en">Sell your watch</span><span class="ru">Продать часы</span></a>
+      </div>
+      <div class="film__hint"><i></i><span class="en">Scroll</span><span class="ru">Листайте</span></div>
+    </div>
+
+    <div class="film__cap" data-cap>
+      <div class="kick">I · <span class="en">Sourcing</span><span class="ru">Поиск</span></div>
+      <h3><span class="en">The watch<br><em>you were looking for</em></span><span class="ru">Часы, которые<br><em>вы искали</em></span></h3>
+      <p><span class="en">Name the reference. We find it through a private network of collectors and dealers.</span><span class="ru">Назовите референс — найдём через закрытую сеть коллекционеров и дилеров.</span></p>
+    </div>
+    <div class="film__cap" data-cap>
+      <div class="kick">II · <span class="en">Showroom</span><span class="ru">Шоурум</span></div>
+      <h3><span class="en">A private room<br><em>in Dubai</em></span><span class="ru">Отдельная комната<br><em>в Дубае</em></span></h3>
+      <p><span class="en">By appointment, so the room and the advisor are yours. Take the time to decide.</span><span class="ru">По записи — комната и советник только ваши. Время подумать — сколько нужно.</span></p>
+    </div>
+    <div class="film__cap" data-cap>
+      <div class="kick">III · <span class="en">Handover</span><span class="ru">Передача</span></div>
+      <h3><span class="en">On your wrist,<br><em>not in a vault</em></span><span class="ru">На вашей руке,<br><em>а не в сейфе</em></span></h3>
+      <p><span class="en">In our showroom, at your hotel, or insured delivery worldwide — with the Fair Passport inside.</span><span class="ru">В шоуруме, в вашем отеле или застрахованной доставкой по миру — с паспортом Fair внутри.</span></p>
+    </div>
+    <div class="film__cap film__cap--final" data-cap>
+      <div class="kick">IV · Fair O’Clock</div>
+      <h3><span class="en">Fair price.<br><em>On time.</em></span><span class="ru">Честная цена.<br><em>Ровно в срок.</em></span></h3>
+      <p><span class="en">An offer within 48 hours. Every watch verified and sold with a buy-back.</span><span class="ru">Предложение за 48 часов. Каждые часы проверены и продаются с правом выкупа.</span></p>
+      <div class="ctas">
+        <a href="#enquire" data-tab="find" class="btn light"><span class="en">Find a watch</span><span class="ru">Найти часы</span><i class="ar"></i></a>
+        <a href="#enquire" data-tab="sell" class="btn line"><span class="en">Get an offer</span><span class="ru">Получить оценку</span></a>
+      </div>
+    </div>
+
+    <div class="film__rail">
+      <span class="film__load" data-film-load><span class="en">Loading film</span><span class="ru">Загружаем фильм</span> <b data-film-pct>0</b>%</span>
+      <div class="film__track"><i data-film-bar></i></div>
+      <ol>
+        <li data-stage><b>I</b><span><span class="en">Sourcing</span><span class="ru">Поиск</span></span></li>
+        <li data-stage><b>II</b><span><span class="en">Showroom</span><span class="ru">Шоурум</span></span></li>
+        <li data-stage><b>III</b><span><span class="en">Handover</span><span class="ru">Передача</span></span></li>
+        <li data-stage><b>IV</b><span>Fair O’Clock</span></li>
+      </ol>
     </div>
   </div>
-</header>
-
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="ph"><img data-ph="hero" alt=""></div>
-  <div class="wrap in">
-    <div class="cap rv">Private Watch House · Dubai</div>
-    <h1 class="rv"><span class="en">Rare watches.<br><em>Certain provenance.</em></span><span class="ru">Редкие часы.<br><em>Безупречная история.</em></span></h1>
-    <p class="sub rv"><span class="en">We find, verify and buy back the world's most coveted timepieces — privately, by appointment.</span><span class="ru">Находим, проверяем и выкупаем самые желанные часы мира — приватно, по записи.</span></p>
-    <div class="ctas rv">
-      <a href="#enquire" data-tab="find" class="btn solid"><span class="en">Find a watch</span><span class="ru">Найти часы</span><i class="ar"></i></a>
-      <a href="#enquire" data-tab="sell" class="btn ghost"><span class="en">Sell your watch</span><span class="ru">Продать часы</span></a>
-    </div>
-  </div>
-  <div class="trust"><div class="wrap">
-    <div><div><b class="en">Verified before it reaches you</b><b class="ru">Проверено до передачи вам</b><span class="en">Every piece independently authenticated</span><span class="ru">Независимая экспертиза каждого экземпляра</span></div></div>
-    <div><div><b class="en">Buy-back on every sale</b><b class="ru">Выкуп каждых часов</b><span class="en">Your watch keeps its liquidity</span><span class="ru">Часы остаются ликвидным активом</span></div></div>
-    <div><div><b class="en">Discreet by design</b><b class="ru">Конфиденциально</b><span class="en">Private showroom, hotel or worldwide delivery</span><span class="ru">Шоурум, отель или доставка по миру</span></div></div>
-  </div></div>
+  <script type="application/json" data-film-stages>[{"f0":0,"f1":115},{"f0":115,"f1":221},{"f0":221,"f1":326},{"f0":326,"f1":443}]</script>
 </section>
 
-<!-- BRANDS -->
-<div class="brands"><div class="track">
-  <span>Patek Philippe</span><i>✦</i><span>Audemars Piguet</span><i>✦</i><span>Richard Mille</span><i>✦</i><span>Rolex</span><i>✦</i><span>Vacheron Constantin</span><i>✦</i><span>A. Lange &amp; Söhne</span><i>✦</i><span>F.P. Journe</span><i>✦</i>
-  <span>Patek Philippe</span><i>✦</i><span>Audemars Piguet</span><i>✦</i><span>Richard Mille</span><i>✦</i><span>Rolex</span><i>✦</i><span>Vacheron Constantin</span><i>✦</i><span>A. Lange &amp; Söhne</span><i>✦</i><span>F.P. Journe</span><i>✦</i>
-</div></div>
-
-<!-- SERVICES -->
-<section class="blk" id="services"><div class="wrap">
-  <div class="head rv">
-    <div><div class="kick"><span class="en">What we do</span><span class="ru">Что мы делаем</span></div><h2><span class="en">Four ways<br>to <em>work with us</em></span><span class="ru">Четыре способа<br><em>работать с нами</em></span></h2></div>
-    <p class="muted"><span class="en">No catalogue to scroll. Tell us what you want — or what you own — and a private advisor takes it from there.</span><span class="ru">Без каталога и бесконечной ленты. Скажите, что ищете или что хотите продать, — дальше работает личный советник.</span></p>
-  </div>
-  <div class="svc">
-    <a class="card rv" href="#enquire" data-tab="find"><div class="ph"><img data-ph="sourcing" alt=""></div><span class="n">I</span>
-      <h3><span class="en">Sourcing</span><span class="ru">Поиск</span></h3><p><span class="en">Name the reference. We find it through a private network of collectors and dealers.</span><span class="ru">Назовите референс — найдём через закрытую сеть коллекционеров и дилеров.</span></p><span class="go"><span class="en">Request a watch</span><span class="ru">Запросить часы</span><i class="ar"></i></span></a>
-    <a class="card rv" href="#enquire" data-tab="sell"><div class="ph"><img data-ph="sell" alt=""></div><span class="n">II</span>
-      <h3><span class="en">Sell &amp; buy-back</span><span class="ru">Выкуп</span></h3><p><span class="en">A considered offer within 48 hours. Paid the same day after inspection.</span><span class="ru">Предложение за 48 часов. Оплата в день осмотра.</span></p><span class="go"><span class="en">Get an offer</span><span class="ru">Получить оценку</span><i class="ar"></i></span></a>
-    <a class="card rv" href="#enquire" data-tab="sell"><div class="ph"><img data-ph="tradein" alt=""></div><span class="n">III</span>
-      <h3><span class="en">Trade-in</span><span class="ru">Обмен</span></h3><p><span class="en">Move from the watch you own to the one you want, in one transaction.</span><span class="ru">От часов, что у вас есть, к тем, что вы хотите, — одной сделкой.</span></p><span class="go"><span class="en">Start a trade</span><span class="ru">Начать обмен</span><i class="ar"></i></span></a>
-    <a class="card rv" href="#passport"><div class="ph"><img data-ph="verify" alt=""></div><span class="n">IV</span>
-      <h3><span class="en">Authentication</span><span class="ru">Экспертиза</span></h3><p><span class="en">Buying privately elsewhere? We verify the piece before you pay.</span><span class="ru">Покупаете у частного лица? Проверим часы до оплаты.</span></p><span class="go"><span class="en">Verify a watch</span><span class="ru">Проверить часы</span><i class="ar"></i></span></a>
+<!-- МАНИФЕСТ -->
+<section class="manifest"><div class="wrap">
+  <svg class="mk rv"><use href="#medal"/></svg>
+  <p class="rv"><span class="en">Fair — an honest appraisal, an honest price, an honest buy-back. <span>O’Clock</span> — an offer exactly when we said it would come.</span><span class="ru">Fair — честная экспертиза, честная цена, честный выкуп. <span>O’Clock</span> — предложение ровно тогда, когда обещали.</span></p>
+  <div class="facts">
+    <div class="rv"><b>48 <em><span class="en">hours</span><span class="ru">часов</span></em></b><span><span class="en">to a considered offer</span><span class="ru">до предложения по вашим часам</span></span></div>
+    <div class="rv"><b>5 <em><span class="en">checks</span><span class="ru">проверок</span></em></b><span><span class="en">before any watch is offered</span><span class="ru">прежде чем мы предложим часы</span></span></div>
+    <div class="rv"><b>1 <em><span class="en">advisor</span><span class="ru">советник</span></em></b><span><span class="en">from first message to handover</span><span class="ru">от первого сообщения до передачи</span></span></div>
   </div>
 </div></section>
 
-<!-- PASSPORT -->
-<section class="blk" id="passport" style="padding-top:0"><div class="wrap split">
-  <div class="ph-box rv"><img data-ph="passport" alt=""></div>
+<!-- УСЛУГИ -->
+<section class="blk" id="services" style="padding-top:0"><div class="wrap">
+  <div class="head">
+    <div class="rv"><div class="kick"><span class="en">What we do</span><span class="ru">Что мы делаем</span></div><h2><span class="en">Four ways<br>to <em>work with us</em></span><span class="ru">Четыре способа<br><em>работать с нами</em></span></h2></div>
+    <p class="lead rv"><span class="en">No catalogue to scroll. Tell us what you want — or what you own — and a private advisor takes it from there.</span><span class="ru">Без каталога и бесконечной ленты. Скажите, что ищете или что хотите продать, — дальше работает личный советник.</span></p>
+  </div>
+  <div class="svc">
+    <a class="card rv" href="#enquire" data-tab="find"><div class="ph"><img data-ph="sourcing" alt=""></div><div class="bd"><span class="n">I</span>
+      <h3><span class="en">Sourcing</span><span class="ru">Поиск</span></h3><p><span class="en">Name the reference. We find it through a private network of collectors and dealers.</span><span class="ru">Назовите референс — найдём через закрытую сеть коллекционеров и дилеров.</span></p><span class="go"><span class="en">Request a watch</span><span class="ru">Запросить часы</span><i class="ar"></i></span></div></a>
+    <a class="card rv" href="#enquire" data-tab="sell"><div class="ph"><img data-ph="sell" alt=""></div><div class="bd"><span class="n">II</span>
+      <h3><span class="en">Sell &amp; buy-back</span><span class="ru">Выкуп</span></h3><p><span class="en">A considered offer within 48 hours. Paid the same day after inspection.</span><span class="ru">Предложение за 48 часов. Оплата в день осмотра.</span></p><span class="go"><span class="en">Get an offer</span><span class="ru">Получить оценку</span><i class="ar"></i></span></div></a>
+    <a class="card rv" href="#enquire" data-tab="sell"><div class="ph"><img data-ph="tradein" alt=""></div><div class="bd"><span class="n">III</span>
+      <h3><span class="en">Trade-in</span><span class="ru">Обмен</span></h3><p><span class="en">Move from the watch you own to the one you want, in one transaction.</span><span class="ru">От часов, что у вас есть, к тем, что вы хотите, — одной сделкой.</span></p><span class="go"><span class="en">Start a trade</span><span class="ru">Начать обмен</span><i class="ar"></i></span></div></a>
+    <a class="card rv" href="#passport"><div class="ph"><img data-ph="verify" alt=""></div><div class="bd"><span class="n">IV</span>
+      <h3><span class="en">Authentication</span><span class="ru">Экспертиза</span></h3><p><span class="en">Buying privately elsewhere? We verify the piece before you pay.</span><span class="ru">Покупаете у частного лица? Проверим часы до оплаты.</span></p><span class="go"><span class="en">Verify a watch</span><span class="ru">Проверить часы</span><i class="ar"></i></span></div></a>
+  </div>
+</div></section>
+
+<!-- ПАСПОРТ -->
+<section class="blk passport" id="passport" style="padding-top:0"><div class="wrap split">
+  <div class="ph-box rv"><img data-ph="passport" alt=""><svg class="seal"><use href="#medal"/></svg></div>
   <div class="rv">
     <div class="kick"><span class="en">The Fair Passport</span><span class="ru">Паспорт Fair</span></div>
     <h2><span class="en">Every watch leaves<br>with <em>its story</em></span><span class="ru">Каждые часы уходят<br>со <em>своей историей</em></span></h2>
-    <div class="rule"></div>
-    <p class="muted" style="margin-bottom:34px"><span class="en">Before a watch is offered, it passes five checks. You receive the full report, signed and sealed.</span><span class="ru">Прежде чем мы предложим часы, они проходят пять проверок. Вы получаете полный отчёт с подписью и печатью.</span></p>
-    <ul class="pass">
+    <p class="lead" style="margin-top:22px"><span class="en">Before a watch is offered, it passes five checks. You receive the full report, signed and sealed.</span><span class="ru">Прежде чем мы предложим часы, они проходят пять проверок. Вы получаете полный отчёт с подписью и печатью.</span></p>
+    <ul class="checks">
       <li><span>01</span><div><b class="en">Reference &amp; serial</b><b class="ru">Референс и серийный номер</b><em class="en">Matched against manufacturer records and stolen-watch registers</em><em class="ru">Сверка с данными производителя и базами украденных часов</em></div></li>
       <li><span>02</span><div><b class="en">Movement</b><b class="ru">Механизм</b><em class="en">Case opened, calibre inspected by a watchmaker</em><em class="ru">Корпус вскрыт, калибр осмотрен часовщиком</em></div></li>
       <li><span>03</span><div><b class="en">Timing</b><b class="ru">Точность</b><em class="en">Timegrapher report on rate, amplitude and beat error</em><em class="ru">Отчёт хронокомпаратора: ход, амплитуда, ошибка такта</em></div></li>
@@ -96,11 +134,11 @@
   </div>
 </div></section>
 
-<!-- ACQUIRING NOW -->
-<section class="blk" style="padding-top:0"><div class="wrap">
-  <div class="head rv">
-    <div><div class="kick"><span class="en">Acquiring now</span><span class="ru">Сейчас ищем</span></div><h2><span class="en">Own one of these?<br><em>We are buying.</em></span><span class="ru">Есть такие часы?<br><em>Мы покупаем.</em></span></h2></div>
-    <a href="#enquire" data-tab="sell" class="btn ghost"><span class="en">Offer your watch</span><span class="ru">Предложить часы</span><i class="ar"></i></a>
+<!-- СЕЙЧАС ПОКУПАЕМ -->
+<section class="blk dark"><div class="wrap">
+  <div class="head">
+    <div class="rv"><div class="kick"><span class="en">Acquiring now</span><span class="ru">Сейчас ищем</span></div><h2><span class="en">Own one of these?<br><em>We are buying.</em></span><span class="ru">Есть такие часы?<br><em>Мы покупаем.</em></span></h2></div>
+    <a href="#enquire" data-tab="sell" class="btn line rv"><span class="en">Offer your watch</span><span class="ru">Предложить часы</span><i class="ar"></i></a>
   </div>
   <div class="acq rv">
     <div><small>Patek Philippe</small><b>Nautilus 5711/1A</b></div>
@@ -112,11 +150,11 @@
   </div>
 </div></section>
 
-<!-- GALLERY -->
-<section class="blk" style="padding-top:0"><div class="wrap">
-  <div class="head rv">
-    <div><div class="kick"><span class="en">What we find</span><span class="ru">Что мы находим</span></div><h2><span class="en">On the wrist,<br><em>not in a vault</em></span><span class="ru">На руке,<br><em>а не в сейфе</em></span></h2></div>
-    <p class="muted"><span class="en">The references our clients ask for most. If it exists, we can find it.</span><span class="ru">Модели, которые у нас просят чаще всего. Если часы существуют — мы их найдём.</span></p>
+<!-- ГАЛЕРЕЯ -->
+<section class="blk"><div class="wrap">
+  <div class="head">
+    <div class="rv"><div class="kick"><span class="en">What we find</span><span class="ru">Что мы находим</span></div><h2><span class="en">If it exists,<br><em>we can find it</em></span><span class="ru">Если часы существуют —<br><em>мы их найдём</em></span></h2></div>
+    <p class="lead rv"><span class="en">The references our clients ask for most.</span><span class="ru">Модели, которые у нас просят чаще всего.</span></p>
   </div>
   <div class="gal">
     <figure class="rv"><img data-ph="g1" alt=""><figcaption data-cap="g1"></figcaption></figure>
@@ -127,24 +165,23 @@
   </div>
 </div></section>
 
-<!-- STEPS -->
+<!-- ШАГИ -->
 <section class="blk" style="padding-top:0"><div class="wrap">
   <div class="head rv"><div><div class="kick"><span class="en">How it works</span><span class="ru">Как это работает</span></div><h2><span class="en">Three steps,<br><em>one advisor</em></span><span class="ru">Три шага,<br><em>один советник</em></span></h2></div></div>
   <div class="steps">
     <div class="rv"><div class="num">1</div><h3><span class="en">Tell us</span><span class="ru">Напишите нам</span></h3><p class="muted"><span class="en">The watch you want, or the one you own. WhatsApp, form or call.</span><span class="ru">Какие часы ищете или какие продаёте. WhatsApp, форма или звонок.</span></p></div>
     <div class="rv"><div class="num">2</div><h3><span class="en">We verify</span><span class="ru">Мы проверяем</span></h3><p class="muted"><span class="en">Your advisor sources or inspects the piece and sends the Fair Passport.</span><span class="ru">Советник находит или осматривает часы и присылает паспорт Fair.</span></p></div>
-    <div class="rv"><div class="num">3</div><h3><span class="en">It's done</span><span class="ru">Сделка</span></h3><p class="muted"><span class="en">In our showroom, at your hotel, or insured delivery worldwide.</span><span class="ru">В шоуруме, в вашем отеле или застрахованной доставкой по миру.</span></p></div>
+    <div class="rv"><div class="num">3</div><h3><span class="en">It’s done</span><span class="ru">Сделка</span></h3><p class="muted"><span class="en">In our showroom, at your hotel, or insured delivery worldwide.</span><span class="ru">В шоуруме, в вашем отеле или застрахованной доставкой по миру.</span></p></div>
   </div>
 </div></section>
 
-<!-- ENQUIRY -->
-<section class="blk enq" id="enquire"><div class="wrap split" style="align-items:start">
+<!-- ЗАЯВКА -->
+<section class="blk enq" id="enquire"><div class="wrap split">
   <div class="rv">
     <div class="kick"><span class="en">Private enquiry</span><span class="ru">Частный запрос</span></div>
     <h2><span class="en">Your advisor<br>replies <em>today</em></span><span class="ru">Советник ответит<br><em>сегодня</em></span></h2>
-    <div class="rule"></div>
-    <p class="muted"><span class="en">Every enquiry is handled by one person, start to finish. Offers are confirmed after inspection — no surprises.</span><span class="ru">Каждый запрос ведёт один человек от начала до конца. Цена подтверждается после осмотра — без сюрпризов.</span></p>
-    <div class="ph-box" style="height:380px;margin-top:44px"><img data-ph="enquiry" alt=""></div>
+    <p class="lead" style="margin-top:22px"><span class="en">Every enquiry is handled by one person, start to finish. Offers are confirmed after inspection — no surprises.</span><span class="ru">Каждый запрос ведёт один человек от начала до конца. Цена подтверждается после осмотра — без сюрпризов.</span></p>
+    <div class="ph-box"><img data-ph="enquiry" alt=""></div>
   </div>
   <div class="rv">
     <div class="tabs"><button data-t="find" class="on"><span class="en">Find a watch</span><span class="ru">Найти</span></button><button data-t="sell"><span class="en">Sell / trade</span><span class="ru">Продать / обмен</span></button><button data-t="visit"><span class="en">Visit</span><span class="ru">Визит</span></button></div>
@@ -160,48 +197,46 @@
           <label><span class="en">Year</span><span class="ru">Год</span><input name="year" placeholder="2021"></label></div>
         <div class="row"><label><span class="en">Box &amp; papers</span><span class="ru">Коробка и документы</span><select name="papers"><option data-ru="Полный комплект">Full set</option><option data-ru="Только документы">Papers only</option><option data-ru="Только часы">Watch only</option></select></label>
           <label><span class="en">I want to</span><span class="ru">Хочу</span><select name="intent"><option data-ru="Продать">Sell</option><option data-ru="Обменять">Trade in</option><option data-ru="Сдать на комиссию">Consign</option></select></label></div>
-        <div class="row" style="grid-template-columns:1fr"><label><span class="en">Photos — you can send them in WhatsApp</span><span class="ru">Фото — можно прислать в WhatsApp</span><input type="file" multiple accept="image/*" style="font-size:14px;color:var(--muted)"></label></div>
       </div>
       <div data-pane="visit" hidden>
         <div class="row"><label><span class="en">Preferred date</span><span class="ru">Дата</span><input type="date" name="date"></label>
           <label><span class="en">Where</span><span class="ru">Где</span><select name="where"><option data-ru="Шоурум">Showroom</option><option data-ru="Мой отель">My hotel</option><option data-ru="Видеозвонок">Video call</option></select></label></div>
       </div>
       <div class="row"><label><span class="en">Name</span><span class="ru">Имя</span><input name="name" required></label>
-        <label><span class="en">WhatsApp</span><span class="ru">WhatsApp</span><input name="phone" type="tel" placeholder="+971" required></label></div>
-      <button class="btn solid" type="submit" style="margin-top:16px"><span class="en">Send to my advisor</span><span class="ru">Отправить советнику</span><i class="ar"></i></button>
+        <label>WhatsApp<input name="phone" type="tel" placeholder="+971" required></label></div>
+      <button class="btn solid" type="submit" style="margin-top:20px"><span class="en">Send to my advisor</span><span class="ru">Отправить советнику</span><i class="ar"></i></button>
       <p class="note"><span class="en">Sent privately to WhatsApp. We never share your details.</span><span class="ru">Отправляется лично в WhatsApp. Ваши данные никому не передаются.</span></p>
     </form>
   </div>
 </div></section>
 
-<!-- CLUB -->
+<!-- КЛУБ -->
 <section class="blk" id="club"><div class="wrap">
-  <div class="head rv">
-    <div><div class="kick">Private Office</div><h2><span class="en">A club, not<br><em>a customer list</em></span><span class="ru">Клуб, а не<br><em>база клиентов</em></span></h2></div>
-    <p class="muted"><span class="en">Membership opens first access to new arrivals, rare allocations and evenings at the house.</span><span class="ru">Членство открывает первый доступ к поступлениям, редким моделям и закрытым вечерам дома.</span></p>
+  <div class="head">
+    <div class="rv"><div class="kick">Private Office</div><h2><span class="en">A club, not<br><em>a customer list</em></span><span class="ru">Клуб, а не<br><em>база клиентов</em></span></h2></div>
+    <p class="lead rv"><span class="en">Membership opens first access to new arrivals, rare allocations and evenings at the house.</span><span class="ru">Членство открывает первый доступ к поступлениям, редким моделям и закрытым вечерам дома.</span></p>
   </div>
   <div class="tiers">
-    <div class="tier rv"><div class="cap">I</div><h3>Client</h3><ul><li class="en">Fair Passport &amp; warranty</li><li class="ru">Паспорт и гарантия</li><li class="en">Fair buy-back, any time</li><li class="ru">Честный выкуп в любой момент</li><li class="en">Service reminders</li><li class="ru">Напоминания о сервисе</li></ul></div>
-    <div class="tier rv" style="border-color:var(--line2)"><div class="cap">II</div><h3>Collector</h3><ul><li class="en">New arrivals 48 hours early</li><li class="ru">Поступления на 48 часов раньше</li><li class="en">Personal advisor on WhatsApp</li><li class="ru">Личный советник в WhatsApp</li><li class="en">Private evenings</li><li class="ru">Закрытые вечера</li></ul></div>
-    <div class="tier hi rv"><div class="cap">III · <span class="en">By invitation</span><span class="ru">По приглашению</span></div><h3><em>Private Office</em></h3><ul><li class="en">Rare pieces sourced worldwide</li><li class="ru">Редкие модели со всего мира</li><li class="en">Collection managed as an asset</li><li class="ru">Коллекция как актив</li><li class="en">Storage &amp; insurance</li><li class="ru">Хранение и страхование</li></ul></div>
+    <div class="tier rv"><div class="cap">I</div><h3>Client</h3><ul><li><span class="en">Fair Passport &amp; warranty</span><span class="ru">Паспорт и гарантия</span></li><li><span class="en">Fair buy-back, any time</span><span class="ru">Честный выкуп в любой момент</span></li><li><span class="en">Service reminders</span><span class="ru">Напоминания о сервисе</span></li></ul></div>
+    <div class="tier rv"><div class="cap">II</div><h3>Collector</h3><ul><li><span class="en">New arrivals 48 hours early</span><span class="ru">Поступления на 48 часов раньше</span></li><li><span class="en">Personal advisor on WhatsApp</span><span class="ru">Личный советник в WhatsApp</span></li><li><span class="en">Private evenings</span><span class="ru">Закрытые вечера</span></li></ul></div>
+    <div class="tier hi rv"><div class="cap">III · <span class="en">By invitation</span><span class="ru">По приглашению</span></div><h3><em>Private Office</em></h3><ul><li><span class="en">Rare pieces sourced worldwide</span><span class="ru">Редкие модели со всего мира</span></li><li><span class="en">Collection managed as an asset</span><span class="ru">Коллекция как актив</span></li><li><span class="en">Storage &amp; insurance</span><span class="ru">Хранение и страхование</span></li></ul></div>
   </div>
 </div></section>
 
-<!-- SHOWROOM -->
+<!-- ШОУРУМ -->
 <section class="show" id="showroom">
   <div class="ph"><img data-ph="showroom" alt=""></div>
-  <div class="wrap in"><div class="box rv">
+  <div class="wrap"><div class="box rv">
     <div class="kick"><span class="en">The showroom</span><span class="ru">Шоурум</span></div>
     <h2><span class="en">By appointment<br>in <em>Dubai</em></span><span class="ru">По записи<br>в <em>Дубае</em></span></h2>
-    <div class="rule"></div>
-    <p class="muted"><span class="en">A private room, a watchmaker's loupe and time to decide. Or we come to you — anywhere in the UAE.</span><span class="ru">Отдельная комната, лупа часовщика и время подумать. Или мы приедем к вам — в любую точку ОАЭ.</span></p>
-    <a href="#enquire" data-tab="visit" class="btn solid" style="margin-top:36px"><span class="en">Book a visit</span><span class="ru">Записаться</span><i class="ar"></i></a>
+    <p><span class="en">A private room, a watchmaker’s loupe and time to decide. Or we come to you — anywhere in the UAE.</span><span class="ru">Отдельная комната, лупа часовщика и время подумать. Или мы приедем к вам — в любую точку ОАЭ.</span></p>
+    <a href="#enquire" data-tab="visit" class="btn light" style="margin-top:36px"><span class="en">Book a visit</span><span class="ru">Записаться</span><i class="ar"></i></a>
   </div></div>
 </section>
 
-<!-- FAQ -->
+<!-- ВОПРОСЫ -->
 <section class="blk faq"><div class="wrap" style="max-width:1060px">
-  <div class="kick rv" style="margin-bottom:14px">FAQ</div>
+  <div class="kick rv">FAQ</div>
   <h2 class="rv" style="margin-bottom:50px"><span class="en">Before you <em>ask</em></span><span class="ru">Частые <em>вопросы</em></span></h2>
   <details class="rv"><summary><span class="en">Are your watches authentic?</span><span class="ru">Часы точно оригинальные?</span></summary><p><span class="en">Every piece passes the five checks of the Fair Passport before it is offered. If a watch ever proves otherwise, we refund it in full.</span><span class="ru">Каждые часы проходят пять проверок паспорта Fair. Если подлинность когда-либо не подтвердится — вернём деньги полностью.</span></p></details>
   <details class="rv"><summary><span class="en">How do you price a watch I sell?</span><span class="ru">Как вы оцениваете мои часы?</span></summary><p><span class="en">By recent transaction data for the exact reference, condition and set. The offer is confirmed after inspection.</span><span class="ru">По данным последних сделок с этим референсом, состоянием и комплектом. Цена подтверждается после осмотра.</span></p></details>
@@ -211,19 +246,21 @@
 </div></section>
 
 <footer><div class="wrap">
+  <div class="big">Fair <span>O’Clock</span></div>
   <div class="cols">
-    <div><a href="#top" class="brand"><svg data-mark width="54" height="54"></svg><span class="wm"><small>FAIR</small><b>O&#8217;CLOCK</b></span></a><p class="muted" style="margin-top:24px;max-width:340px;font-size:15px"><span class="en">Private watch house. Sourcing, buy-back, trade-in and authentication.</span><span class="ru">Частный часовой дом. Поиск, выкуп, обмен и экспертиза.</span></p></div>
+    <div><p style="color:rgba(243,238,228,.7);max-width:340px;font-size:15px"><span class="en">Private watch house in Dubai. Sourcing, buy-back, trade-in and authentication.</span><span class="ru">Частный часовой дом в Дубае. Поиск, выкуп, обмен и экспертиза.</span></p></div>
     <div><h4><span class="en">House</span><span class="ru">Дом</span></h4><ul><li><a href="#services"><span class="en">Services</span><span class="ru">Услуги</span></a></li><li><a href="#passport"><span class="en">Fair Passport</span><span class="ru">Паспорт Fair</span></a></li><li><a href="#club">Private Office</a></li></ul></div>
     <div><h4><span class="en">Contact</span><span class="ru">Контакты</span></h4><ul><li>WhatsApp</li><li>Instagram</li><li>Telegram</li></ul></div>
     <div><h4><span class="en">Visit</span><span class="ru">Визит</span></h4><ul><li><span class="en">Dubai, by appointment</span><span class="ru">Дубай, по записи</span></li><li><a href="#enquire" data-tab="visit"><span class="en">Book a visit</span><span class="ru">Записаться</span></a></li></ul></div>
   </div>
-  <div class="legal"><span>© 2026 Fair O’Clock</span><span class="en">Fair O’Clock is an independent dealer and is not affiliated with the brands shown.</span><span class="ru">Fair O’Clock — независимый дилер, не связанный с представленными брендами.</span></div>
+  <div class="legal"><span>© 2026 Fair O’Clock</span><span><span class="en">Fair O’Clock is an independent dealer and is not affiliated with the brands shown.</span><span class="ru">Fair O’Clock — независимый дилер, не связанный с представленными брендами.</span></span></div>
 </div></footer>
 
-<a class="wa" href="#enquire" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#1A120A"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
+<a class="wa" href="#enquire" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#F3EEE4"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
 
-<script src="assets/photos.js?v=4"></script>
-<script src="assets/mark.js?v=4"></script>
-<script src="assets/site.js?v=4"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/photos.js?v=1"></script>
+<script src="assets/app.js?v=2"></script>
+<script src="assets/film.js?v=2"></script>
 </body>
 </html>
